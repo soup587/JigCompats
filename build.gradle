@@ -38,6 +38,8 @@ subprojects {
         maven { url "https://maven.hexxy.media" }
         maven { url "https://thedarkcolour.github.io/KotlinForForge/" }
         maven { url "https://maven.theillusivec4.top" }
+
+        maven { url "https://maven.kosmx.dev/" }
     }
 
     dependencies {

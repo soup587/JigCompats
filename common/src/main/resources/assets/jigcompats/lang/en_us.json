@@ -12,5 +12,10 @@
   "figura.docs.itemstack.hex.can_recharge": "[Hexcasting]\nGets if this item's media reserves can be refilled",
   "figura.docs.itemstack.hex.can_provide_media": "[Hexcasting]\nGets if this item's media can provide media to external sources",
   "figura.docs.itemstack.hex.get_consumption_priority":"[Hexcasting]\nReturns the priority for this media holder to be selected when casting a hex\nHigher priorities are taken first",
-  "figura.docs.itemstack.hex.can_craft_battery": "[Hexcasting]\nGets if this item can be used to create a battery for media items"
+  "figura.docs.itemstack.hex.can_craft_battery": "[Hexcasting]\nGets if this item can be used to create a battery for media items",
+
+  "figura.docs.player.playeranimator.get_anim_list": "[PlayerAnimator]\nReturns a list of registered animations for this player\nMay be unstable, please primarily use this to get the ids and hardcode those into your avatar!",
+  "figura.docs.player.playeranimator.anim_is_active": "[PlayerAnimator]\nReturns true if the given animation is active",
+  "figura.docs.player.playeranimator.get_anim": "[PlayerAnimator]\nReturns a table containing information about the given animation",
+  "figura.docs.player.playeranimator.set_anim_enabled": "[PlayerAnimator]\nSets if the given animation should play or not\nThis only affects transforms and may not work properly"
 }

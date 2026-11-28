@@ -65,6 +65,8 @@ dependencies {
 
     modApi("me.shedaniel.cloth:cloth-config-forge:$cloth_config_version")
 
+    modCompileOnly("maven.modrinth:penumbraphantasm:$penumbra_phantasm_version")
+
     common(project(path: ":common", configuration: "namedElements")) { transitive = false }
     shadowCommon(project(path: ":common", configuration: "transformProductionForge")) { transitive = false }
 }

@@ -15,7 +15,7 @@ import org.spongepowered.asm.mixin.Unique;
 import java.util.HashMap;
 import java.util.Map;
 
-@Mixin(value = HostAPI.class)
+@Mixin(value = HostAPI.class, remap = false)
 public abstract class HostAPIMixin {
 
     @Shadow

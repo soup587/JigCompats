@@ -4,11 +4,14 @@
   "compatibilityLevel": "JAVA_17",
   "minVersion": "0.8",
   "client": [
-  ],
-  "mixins": [
     "figura.lua.hexcasting.HostAPIMixin",
-    "figura.lua.hexcasting.ItemStackAPIMixin"
+    "figura.lua.hexcasting.ItemStackAPIMixin",
+    "figura.lua.playeranimator.PlayerAPIMixin",
+    "figura.lua.playeranimator.AvatarMixin",
+    "figura.lua.playeranimator.RendererAPIMixin",
+    "figura.lua.playeranimator.FiguraLuaRuntimeMixin"
   ],
+  "mixins": [],
   "injectors": {
     "defaultRequire": 1
   }

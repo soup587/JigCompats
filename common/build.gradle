@@ -23,6 +23,9 @@ dependencies {
 
     modCompileOnly("at.petra-k.hexcasting:hexcasting-common-$minecraft_version:$hexcasting_version")
 
+    modCompileOnly("dev.kosmx.player-anim:player-animation-lib:$player_animator_version+1.20")
+    compileOnly("dev.kosmx.player-anim:anim-core:$player_animator_version+1.20")
+
     // We depend on fabric loader here to use the fabric @Environment annotations and get the mixin dependencies
     // Do NOT use other classes from fabric loader
     modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
