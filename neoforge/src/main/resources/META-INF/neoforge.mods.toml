@@ -3,6 +3,9 @@ loaderVersion = "[4,)"
 #issueTrackerURL = ""
 license = "MIT"
 
+logoFile = "assets/jigcompats/icon.png"
+logoBlur = false
+
 [[mixins]]
 config = "jigcompats.mixins.json"
 [[mixins]]
@@ -15,8 +18,6 @@ displayName = "${mod_name}"
 logoFile="icon.png"
 authors = "${authors}"
 description = "${description}"
-
-#logoFile = ""
 
 [[dependencies.${mod_id}]]
 modId = "neoforge"
