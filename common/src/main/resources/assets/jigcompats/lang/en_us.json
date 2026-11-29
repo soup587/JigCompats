@@ -4,5 +4,7 @@
   "figura.docs.renderer.create.should_skyhook_animation": "Gets if you should play the Chain Conveyor riding animation",
   "figura.docs.renderer.create.set_skyhook_animation": "Sets if you should play the Chain Conveyor riding animation",
   "figura.docs.renderer.create.should_cardboard_box": "Gets if you should hide in a box when using Cardboard Armor",
-  "figura.docs.renderer.create.set_cardboard_box": "Sets if you should hide in a box when using Cardboard Armor\nThis will also disable the first person overlay"
+  "figura.docs.renderer.create.set_cardboard_box": "Sets if you should hide in a box when using Cardboard Armor\nThis will also disable the first person overlay",
+
+  "figura.docs.living_entity.accessories.get_accessories": "Returns a table of this entity's accessories\nEach slot type contains a list of items, which provide the item itself and whether it should be visible or not\nIf the first argument is true, it will instead return cosmetic accessories"
 }

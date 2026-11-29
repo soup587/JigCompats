@@ -23,7 +23,7 @@
     ]
   },
   "mixins": [
-    "jigcompats.mixins.json"
+    "jigcompats-common.mixins.json"
   ],
   "depends": {
     "minecraft": ">=1.21.1",

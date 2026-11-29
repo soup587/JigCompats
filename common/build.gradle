@@ -15,6 +15,7 @@ dependencies {
     // Figura common lib
     modCompileOnly("org.figuramc:figura-common-intermediary:$figura_version")
 
+    modCompileOnly("io.wispforest:accessories-common:$accessories_version")
 
     // We depend on Fabric Loader here to use the Fabric @Environment annotations,
     // which get remapped to the correct annotations on each platform.

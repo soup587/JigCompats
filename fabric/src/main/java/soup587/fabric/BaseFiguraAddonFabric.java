@@ -2,7 +2,7 @@ package soup587.fabric;
 
 import net.fabricmc.api.ModInitializer;
 
-import soup587.JigCompats;
+import soup587.jigcompats.JigCompats;
 
 public final class BaseFiguraAddonFabric implements ModInitializer {
     @Override

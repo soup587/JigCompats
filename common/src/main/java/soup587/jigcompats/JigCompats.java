@@ -1,4 +1,4 @@
-package soup587;
+package soup587.jigcompats;
 
 public final class JigCompats {
     public static final String MOD_ID = "jigcompats";

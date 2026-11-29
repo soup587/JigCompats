@@ -5,6 +5,8 @@ license = "MIT"
 
 [[mixins]]
 config = "jigcompats.mixins.json"
+[[mixins]]
+config = "jigcompats-common.mixins.json"
 
 [[mods]]
 modId = "${mod_id}"
