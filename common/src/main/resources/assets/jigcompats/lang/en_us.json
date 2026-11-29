@@ -1,10 +1,10 @@
 {
-  "figura.docs.living_entity.create.is_riding_chain_conveyor": "Returns true if this entity is riding a Chain Conveyor",
-  "figura.docs.living_entity.create.is_cardboard_stealth": "Returns true if this entity is in stealth using Cardboard Armor",
-  "figura.docs.renderer.create.should_skyhook_animation": "Gets if you should play the Chain Conveyor riding animation",
-  "figura.docs.renderer.create.set_skyhook_animation": "Sets if you should play the Chain Conveyor riding animation",
-  "figura.docs.renderer.create.should_cardboard_box": "Gets if you should hide in a box when using Cardboard Armor",
-  "figura.docs.renderer.create.set_cardboard_box": "Sets if you should hide in a box when using Cardboard Armor\nThis will also disable the first person overlay",
+  "figura.docs.living_entity.create.is_riding_chain_conveyor": "[Create] Returns true if this entity is riding a Chain Conveyor",
+  "figura.docs.living_entity.create.is_cardboard_stealth": "[Create] Returns true if this entity is in stealth using Cardboard Armor",
+  "figura.docs.renderer.create.should_skyhook_animation": "[Create] Gets if you should play the Chain Conveyor riding animation",
+  "figura.docs.renderer.create.set_skyhook_animation": "[Create] Sets if you should play the Chain Conveyor riding animation",
+  "figura.docs.renderer.create.should_cardboard_box": "[Create] Gets if you should hide in a box when using Cardboard Armor",
+  "figura.docs.renderer.create.set_cardboard_box": "[Create] Sets if you should hide in a box when using Cardboard Armor\nThis will also disable the first person overlay",
 
-  "figura.docs.living_entity.accessories.get_accessories": "Returns a table of this entity's accessories\nEach slot type contains a list of items, which provide the item itself and whether it should be visible or not\nIf the first argument is true, it will instead return cosmetic accessories"
+  "figura.docs.living_entity.accessories.get_accessories": "[Accessories] Returns a table of this entity's accessories\nEach slot type contains a list of items, which provide the item itself and whether it should be visible or not\nIf the first argument is true, it will instead return cosmetic accessories"
 }
